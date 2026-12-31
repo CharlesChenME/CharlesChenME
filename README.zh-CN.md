@@ -1,32 +1,13 @@
-<p><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/hao-chen-compact.svg"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/hao-chen.svg" width="100%" alt="Hao Chen · 计算材料物理 · 缺陷热力学与 AI for Materials。图中为 FeO 晶格中的铁空位示意。"></picture></p>
+<p><a href="https://github.com/CharlesChenME/CharlesChenME/blob/main/STRUCTURE.zh-CN.md"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-zh-night-small.webp"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-zh-day-small.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-zh-night.webp"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-zh-day.webp" alt="陈浩 Hao Chen。计算材料物理，缺陷热力学与 AI for Materials。图中为赤铁矿中的一个铁原子及其周围六个氧原子。"></picture></a></p>
 
-[English](https://github.com/CharlesChenME/CharlesChenME) · [马普所个人主页](https://www.mpie.de/4861980/hao-chen) · [Psi-k 海报表彰](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909)
+我在杜塞尔多夫的[马普可持续材料研究所](https://www.mpie.de/4861980/hao-chen)读博，用 DFT+U 研究[铁氧化物](https://www.mpie.de/5040388/FeOx_DFT)中的点缺陷和小极化子。
 
-**晶体里少了一个原子，电荷去了哪里？**
+赤铁矿（α-Fe₂O₃）中同一种缺陷的形成能，不同论文的结果相差超过 2 eV。我们以铁空位和铁间隙原子的形成能曲线交点为参照，[统一了能量基准](https://doi.org/10.1038/s41524-026-02281-w)，将研究间的偏差缩小了约 80%。
 
-我在德国杜塞尔多夫的马克斯·普朗克可持续材料研究所攻读博士。我用第一性原理计算（DFT+U）和热力学模型，研究强关联铁氧化物中的点缺陷与小极化子如何分担电荷。
+### 下一次 DFT 计算，先算什么？
 
-不同研究报道的赤铁矿缺陷形成能相差超过 2 eV。在[发表于 *npj Computational Materials* 的工作](https://doi.org/10.1038/s41524-026-02281-w)中，我们把这些计算结果对齐到共同的能量基准，三类缺陷的跨研究平均偏差下降了**约 80%**。
+**[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** 根据局域原子环境和空位电荷给氧位点排序。每组三到四个位点，只选两个去算，670 组测试中有 565 组能找到最低能位点。试着[切换 ZrO₂ 中的空位电荷](https://charleschenme.github.io/VacancyRank/)，看看最优位点怎样变化。
 
-## 算力有限，下一步先算什么？
+**[GapLens](https://github.com/CharlesChenME/GapLens)** 用来筛选宽带隙晶体。我用 LoRA 微调了 Qwen2.5-0.5B-Instruct。测试集中有 701 个晶体的 HSE 带隙不低于 3 eV。模型根据化学式和 GGA 带隙筛出测试集的 40%，其中包含 608 个目标晶体。[调整筛选预算](https://charleschenme.github.io/GapLens/)
 
-我做了两个机器学习工具，分别筛选缺陷位点和晶体材料。两项测试都按化学体系划分，避免同一组元素构成的材料同时出现在训练集和测试集中。
-
-<p><a href="https://charleschenme.github.io/VacancyRank/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/vacancyrank-compact.svg"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/vacancyrank.svg" width="100%" alt="VacancyRank 演示。这个 ZrO₂ 结构中，氧空位电荷从 0 变为 +2 时，能量最低的位点从 O2 变成 O1。"></picture></a></p>
-
-**VacancyRank** 根据局域原子环境和空位电荷，预测不同氧位点的优先顺序。每组有三到四个不等价位点，只选两个去做 DFT，能否找到最低能位点？模型在 670 组测试中命中了 **565 组**。
-
-**[切换空位电荷 ↗](https://charleschenme.github.io/VacancyRank/)** · [项目与代码](https://github.com/CharlesChenME/VacancyRank/blob/main/README.zh-CN.md) · [对比结果](https://charleschenme.github.io/VacancyRank/#benchmark)
-
-<p><a href="https://charleschenme.github.io/GapLens/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/gaplens-compact.svg"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/gaplens.svg" width="100%" alt="GapLens 演示。九种 BiFeO₃ 结构的 HSE 带隙介于 1.56 和 3.56 eV 之间，五种达到 3 eV。"></picture></a></p>
-
-**GapLens** 用 LoRA 微调 Qwen2.5-0.5B-Instruct，筛选宽带隙晶体。给定化学式和计算成本较低的 GGA 带隙，模型从 1,562 个结构中选出 625 个（40%）。测试集中有 701 个结构的 HSE 带隙不低于 3 eV，其中 **608 个**入选。
-
-**[调整计算预算 ↗](https://charleschenme.github.io/GapLens/)** · [项目与代码](https://github.com/CharlesChenME/GapLens/blob/main/README.zh-CN.md) · [模型对比](https://charleschenme.github.io/GapLens/#compare)
-
-## 常用工具
-
-**材料模拟** &nbsp; DFT / DFT+U · VASP · SPHInX · CASTEP · pyiron · Slurm<br>
-**机器学习** &nbsp; Python · PyTorch · scikit-learn · Transformers · PEFT
-
-[铁氧化物研究](https://www.mpie.de/5040388/FeOx_DFT) · [图示及数据来源](https://github.com/CharlesChenME/CharlesChenME/blob/main/FIGURES.md)
+[English](https://github.com/CharlesChenME) &nbsp;·&nbsp; [Psi-k 2025 海报表彰](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909) &nbsp;·&nbsp; [晶体结构说明](https://github.com/CharlesChenME/CharlesChenME/blob/main/STRUCTURE.zh-CN.md)

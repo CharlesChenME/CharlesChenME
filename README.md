@@ -1,32 +1,13 @@
-<p><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/hao-chen-compact.svg"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/hao-chen.svg" width="100%" alt="Hao Chen · Computational materials physics · Defect thermodynamics and AI for Materials. Schematic of an iron vacancy in FeO."></picture></p>
+<p><a href="https://github.com/CharlesChenME/CharlesChenME/blob/main/STRUCTURE.md"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-en-night-small.webp"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-en-day-small.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-en-night.webp"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-en-day.webp" alt="Hao Chen. Computational Materials Physics. Defect thermodynamics and AI for Materials. An iron site and its six oxygen neighbours in hematite."></picture></a></p>
 
-[中文简介](https://github.com/CharlesChenME/CharlesChenME/blob/main/README.zh-CN.md) · [MPI-SusMat](https://www.mpie.de/4861980/hao-chen) · [Psi-k 2025](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909 "Poster Commendation at Psi-k 2025, Lausanne")
+I’m a PhD researcher at [MPI-SusMat](https://www.mpie.de/4861980/hao-chen) in Düsseldorf. I study point defects and small polarons in [iron oxides](https://www.mpie.de/5040388/FeOx_DFT) using DFT+U.
 
-**When an atom leaves a crystal, where does the charge go?**
+For the same defect in hematite (α-Fe₂O₃), published formation energies differed by over 2 eV. We [used the iron Frenkel pair as a common reference](https://doi.org/10.1038/s41524-026-02281-w) and reduced the discrepancy between studies by about 80%.
 
-I’m a PhD researcher at the Max Planck Institute for Sustainable Materials in Düsseldorf. I use DFT+U and thermodynamics to study how point defects and small polarons share charge in strongly correlated iron oxides.
+### Which DFT calculation should I run next?
 
-Published defect formation energies for hematite varied by more than 2 eV. In [*npj Computational Materials*](https://doi.org/10.1038/s41524-026-02281-w), we showed that aligning the energy references across studies reduced the mean discrepancy for three defect types by **about 80%**.
+**[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** ranks oxygen sites using the local atomic environment and vacancy charge. In 565 of 670 tests with three or four sites, the top two included the DFT minimum. [Change the charge in ZrO₂](https://charleschenme.github.io/VacancyRank/) to see the preferred site switch.
 
-## Which DFT calculation should I run next?
+**[GapLens](https://github.com/CharlesChenME/GapLens)** screens crystals for wide band gaps. I fine-tuned Qwen2.5-0.5B-Instruct with LoRA. Given formulas and GGA gaps, it selected 40% of the test set and recovered 608 of 701 crystals with HSE gaps of at least 3 eV. [Adjust the screening budget](https://charleschenme.github.io/GapLens/).
 
-I built two ML tools to prioritize calculations. Try them on chemical systems held out for testing.
-
-<p><a href="https://charleschenme.github.io/VacancyRank/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/vacancyrank-compact.svg"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/vacancyrank.svg" width="100%" alt="VacancyRank demo. In this ZrO₂ structure, the lowest-energy oxygen vacancy switches from site O2 at charge 0 to O1 at +2."></picture></a></p>
-
-**VacancyRank** uses the local atomic environment and vacancy charge to rank oxygen sites. In **565 of 670 cases** with three or four candidates, the neural ensemble’s top two picks included the lowest-energy site according to DFT.
-
-**[Rank sites ↗](https://charleschenme.github.io/VacancyRank/)** · [Code](https://github.com/CharlesChenME/VacancyRank) · [Benchmark](https://charleschenme.github.io/VacancyRank/#benchmark)
-
-<p><a href="https://charleschenme.github.io/GapLens/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/gaplens-compact.svg"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/gaplens.svg" width="100%" alt="GapLens demo. Nine BiFeO₃ structures have HSE gaps from 1.56 to 3.56 eV. Five meet the 3 eV threshold."></picture></a></p>
-
-For **GapLens**, I fine-tuned Qwen2.5-0.5B-Instruct with LoRA. Using formulas and lower-cost GGA band gaps, the model shortlisted 40% of the test set (625 of 1,562 structures). The shortlist included **608 of 701** crystals with HSE gaps of at least 3 eV.
-
-**[Screen crystals ↗](https://charleschenme.github.io/GapLens/)** · [Code](https://github.com/CharlesChenME/GapLens) · [Benchmark](https://charleschenme.github.io/GapLens/#compare)
-
-## Tools I use
-
-**Simulation** &nbsp; DFT / DFT+U · VASP · SPHInX · CASTEP · pyiron · Slurm<br>
-**Machine learning** &nbsp; Python · PyTorch · scikit-learn · Transformers · PEFT
-
-[Iron oxide research](https://www.mpie.de/5040388/FeOx_DFT) · [Figure credits](https://github.com/CharlesChenME/CharlesChenME/blob/main/FIGURES.md)
+[中文](https://github.com/CharlesChenME/CharlesChenME/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Psi-k 2025 commendation](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909 "Poster commendation at Psi-k 2025 in Lausanne") &nbsp;·&nbsp; [The crystal](https://github.com/CharlesChenME/CharlesChenME/blob/main/STRUCTURE.md)

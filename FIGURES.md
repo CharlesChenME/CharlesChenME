@@ -1,6 +1,10 @@
 # About the figures
 
-The header is a schematic of a missing iron atom in a rock-salt FeO lattice. The drawing illustrates the lattice before structural relaxation. The two project figures show examples from the held-out predictions. Each figure has a wide and a compact layout.
+The profile header shows five connected FeO₆ octahedra in hematite. The [wider view and coordinates](STRUCTURE.md) show how the oxygen sites are shared. [中文说明](STRUCTURE.zh-CN.md)
+
+## Earlier illustrations
+
+The previous header is a schematic of a missing iron atom in a rock-salt FeO lattice. The drawing illustrates the lattice before structural relaxation. The two project figures show examples from the held-out predictions. Each figure has a wide and a compact layout.
 
 ## VacancyRank
 
