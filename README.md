@@ -10,4 +10,4 @@ Reported formation energies for the same defect in hematite (α-Fe₂O₃) can d
 
 **[GapLens](https://github.com/CharlesChenME/GapLens)** — Can we discover wide-bandgap materials without running expensive calculations on every candidate? I fine-tuned Qwen2.5 using LoRA to screen crystals from their chemical formulas and low-cost band gap estimates. By shortlisting just **40%** of the test set, the model captured **86.7%** of all wide-bandgap candidates. [Try the demo →](https://charleschenme.github.io/GapLens/)
 
-[中文](https://github.com/CharlesChenME/CharlesChenME/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Psi-k 2025 commendation](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909 "Poster commendation at Psi-k 2025 in Lausanne")
+[中文](https://github.com/CharlesChenME/CharlesChenME/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Psi-k 2025 Poster Commendation](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909 "Poster commendation at Psi-k 2025 in Lausanne")
