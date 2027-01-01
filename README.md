@@ -2,7 +2,7 @@
 
 I’m a PhD researcher at [MPI-SusMat](https://www.mpie.de/person/127677/2281) in Düsseldorf. I study point defects and small polarons in [iron oxides](https://www.mpie.de/5040388/FeOx_DFT) using DFT+U.
 
-Reported formation energies for the same defect in hematite (α-Fe₂O₃) can differ by roughly 2 eV. We proposed an alignment framework that reduced this discrepancy by about 80%. For details, see my paper in [*npj Comput. Mater.*](https://doi.org/10.1038/s41524-026-02281-w) **12**, 284 (2026).
+Reported formation energies for the same defect in hematite (α-Fe₂O₃) can differ by \~2 eV. We proposed an alignment framework that reduced this discrepancy by \~80%. For details, see my paper in [*npj Comput. Mater.*](https://doi.org/10.1038/s41524-026-02281-w) **12**, 284 (2026).
 
 ### Which DFT calculation should I run next?
 
