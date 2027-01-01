@@ -10,4 +10,4 @@
 
 **[GapLens](https://github.com/CharlesChenME/GapLens)** — 能否在不对所有候选材料进行昂贵计算的情况下，发现宽带隙材料？我使用 LoRA 微调了 Qwen2.5，结合化学式和低成本的带隙估算进行材料筛选。模型仅筛选出测试集中的 **40%**，便覆盖了 **86.7%** 的宽带隙候选材料。 [在线演示 →](https://charleschenme.github.io/GapLens/)
 
-[English](https://github.com/CharlesChenME) &nbsp;·&nbsp; [Psi-k 2025 海报表彰](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909) &nbsp;·&nbsp; [晶体结构说明](https://github.com/CharlesChenME/CharlesChenME/blob/main/STRUCTURE.zh-CN.md)
+[English](https://github.com/CharlesChenME) &nbsp;·&nbsp; [Psi-k 2025 海报表彰](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909)
