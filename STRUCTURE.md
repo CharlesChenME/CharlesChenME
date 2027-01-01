@@ -1,12 +1,16 @@
 # Hematite · α-Fe₂O₃
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-night.webp"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-day.webp" width="620" alt="Local FeO₆ coordination in hematite."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-night.webp?v=6525b2e79b"><img src="https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/studio-day.webp?v=7a2b7c5ade" width="620" alt="An iron Frenkel pair in hematite. The orange outline marks an iron vacancy on the left. The solid orange sphere on the right marks an interstitial iron atom."></picture></p>
 
-This wider view of [hematite](https://doi.org/10.1038/s41524-026-02281-w) shows ten FeO₆ octahedra sharing oxygen atoms. The open octahedron reveals the central iron atom and its six oxygen neighbours. The other iron atoms lie inside the solid octahedra. The colours highlight the local geometry and have no charge scale.
+An iron atom leaves its lattice site in hematite and occupies an interstitial site. The vacancy (orange outline, left) and the interstitial iron atom (solid orange sphere, right) form an **iron Frenkel pair**. The sketch shows the sites before structural relaxation.
 
-The Fe–O distances fall into two groups of three, at 1.946 Å and 2.116 Å. The atomic positions come from the bulk structure. Atom sizes and edge widths are illustrative.
+In [our work on hematite](https://doi.org/10.1038/s41524-026-02281-w), we used the intersection of the vacancy and interstitial formation energy curves to align results across studies.
 
-[View the fragment (XYZ)](https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/fragment.xyz) &nbsp;·&nbsp; [Full unit cell (CIF)](https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/hematite.cif)
+### Bulk reference
+
+The files below describe defect-free hematite. The XYZ fragment contains ten FeO₆ octahedra. Each iron has three short Fe–O bonds (1.946 Å) and three longer ones (2.116 Å).
+
+[Bulk fragment (XYZ)](https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/fragment.xyz) &nbsp;·&nbsp; [Full unit cell (CIF)](https://raw.githubusercontent.com/CharlesChenME/CharlesChenME/main/assets/hematite.cif)
 
 [Crystallographic data](https://soilsfacstaff.cals.wisc.edu/facstaff/barak/virtual_museum/hematite/hematite_data.html) from Blake et al., *American Mineralogist* **51**, 123–129 (1966). The hexagonal cell has space group R−3c (No. 167), with a = b = 5.038 Å and c = 13.772 Å.
 

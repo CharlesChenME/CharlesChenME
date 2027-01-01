@@ -1,10 +1,10 @@
 # About the figures
 
-The profile header shows five connected FeO₆ octahedra in hematite. The [wider view and coordinates](STRUCTURE.md) show how the oxygen sites are shared. [中文说明](STRUCTURE.zh-CN.md)
+The profile banner shows an iron Frenkel pair in hematite. The orange outline marks the vacancy and the solid orange sphere marks the interstitial. The [structure notes](STRUCTURE.md) explain the unrelaxed sketch and link to defect-free reference coordinates. [中文说明](STRUCTURE.zh-CN.md)
 
 ## Earlier illustrations
 
-The previous header is a schematic of a missing iron atom in a rock-salt FeO lattice. The drawing illustrates the lattice before structural relaxation. The two project figures show examples from the held-out predictions. Each figure has a wide and a compact layout.
+The archived FeO header illustrates a missing iron atom in a rock-salt lattice before relaxation. The archived [VacancyRank](assets/vacancyrank.svg) and [GapLens](assets/gaplens.svg) plots use held-out predictions. Each has a wide and a compact layout.
 
 ## VacancyRank
 
