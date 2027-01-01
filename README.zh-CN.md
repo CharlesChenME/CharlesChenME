@@ -4,7 +4,7 @@
 
 对于赤铁矿（α-Fe₂O₃）中的同一种缺陷，不同研究给出的形成能可能相差约 2 eV。我们提出了一套能量对齐框架，将这一差距缩小了约 80%。详见论文 [*npj Comput. Mater.*](https://doi.org/10.1038/s41524-026-02281-w) **12**, 284 (2026)。
 
-### 下一次 DFT 计算，先算什么？
+### 材料物理 × AI
 
 **[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** 根据局域原子环境和空位电荷给氧位点排序。每组三到四个位点，只选两个去算，670 组测试中有 565 组能找到最低能位点。试着[切换 ZrO₂ 中的空位电荷](https://charleschenme.github.io/VacancyRank/)，看看最优位点怎样变化。
 

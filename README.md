@@ -4,7 +4,7 @@ I’m a PhD researcher at [MPI-SusMat](https://www.mpie.de/person/127677/2281) i
 
 Reported formation energies for the same defect in hematite (α-Fe₂O₃) can differ by \~2 eV. We proposed an alignment framework that reduced this discrepancy by \~80%. For details, see my paper in [*npj Comput. Mater.*](https://doi.org/10.1038/s41524-026-02281-w) **12**, 284 (2026).
 
-### Which DFT calculation should I run next?
+### Materials Physics × AI
 
 **[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** ranks oxygen sites using the local atomic environment and vacancy charge. In 565 of 670 tests with three or four sites, the top two included the DFT minimum. [Change the charge in ZrO₂](https://charleschenme.github.io/VacancyRank/) to see the preferred site switch.
 
