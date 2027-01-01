@@ -6,8 +6,8 @@ Reported formation energies for the same defect in hematite (α-Fe₂O₃) can d
 
 ### Materials Physics × AI
 
-**[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** ranks oxygen sites using the local atomic environment and vacancy charge. In 565 of 670 tests with three or four sites, the top two included the DFT minimum. [Change the charge in ZrO₂](https://charleschenme.github.io/VacancyRank/) to see the preferred site switch.
+**[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** — Which oxygen atom takes the least energy to remove from a crystal? I trained a neural network in PyTorch to identify promising vacancy sites before running expensive DFT calculations. Across 670 tests with three or four candidate sites, the model’s top two choices captured the lowest-energy site **84.3%** of the time, compared with **60%** for random selection. [Try the demo →](https://charleschenme.github.io/VacancyRank/)
 
-**[GapLens](https://github.com/CharlesChenME/GapLens)** screens crystals for wide band gaps. I fine-tuned Qwen2.5-0.5B-Instruct with LoRA. Given formulas and GGA gaps, it selected 40% of the test set and recovered 608 of 701 crystals with HSE gaps of at least 3 eV. [Adjust the screening budget](https://charleschenme.github.io/GapLens/).
+**[GapLens](https://github.com/CharlesChenME/GapLens)** — Can we discover wide-bandgap materials without running expensive calculations on every candidate? I fine-tuned Qwen2.5 using LoRA to screen crystals from their chemical formulas and low-cost band gap estimates. By shortlisting just **40%** of the test set, the model captured **86.7%** of all wide-bandgap candidates. [Try the demo →](https://charleschenme.github.io/GapLens/)
 
 [中文](https://github.com/CharlesChenME/CharlesChenME/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Psi-k 2025 commendation](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909 "Poster commendation at Psi-k 2025 in Lausanne") &nbsp;·&nbsp; [The crystal](https://github.com/CharlesChenME/CharlesChenME/blob/main/STRUCTURE.md)

@@ -6,8 +6,8 @@
 
 ### 材料物理 × AI
 
-**[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** 根据局域原子环境和空位电荷给氧位点排序。每组三到四个位点，只选两个去算，670 组测试中有 565 组能找到最低能位点。试着[切换 ZrO₂ 中的空位电荷](https://charleschenme.github.io/VacancyRank/)，看看最优位点怎样变化。
+**[VacancyRank](https://github.com/CharlesChenME/VacancyRank)** — 晶体中的哪个氧原子最容易被移除？我使用 PyTorch 训练了一个神经网络，在进行昂贵的 DFT 计算之前，优先筛选最有潜力的氧空位。在 670 组包含三至四个候选位点的测试中，模型推荐的前两个位点命中最低能位点的比例达到 **84.3%**，随机选择则为 **60%**。 [在线演示 →](https://charleschenme.github.io/VacancyRank/)
 
-**[GapLens](https://github.com/CharlesChenME/GapLens)** 用来筛选宽带隙晶体。我用 LoRA 微调了 Qwen2.5-0.5B-Instruct。测试集中有 701 个晶体的 HSE 带隙不低于 3 eV。模型根据化学式和 GGA 带隙筛出测试集的 40%，其中包含 608 个目标晶体。[调整筛选预算](https://charleschenme.github.io/GapLens/)
+**[GapLens](https://github.com/CharlesChenME/GapLens)** — 能否在不对所有候选材料进行昂贵计算的情况下，发现宽带隙材料？我使用 LoRA 微调了 Qwen2.5，结合化学式和低成本的带隙估算进行材料筛选。模型仅筛选出测试集中的 **40%**，便覆盖了 **86.7%** 的宽带隙候选材料。 [在线演示 →](https://charleschenme.github.io/GapLens/)
 
 [English](https://github.com/CharlesChenME) &nbsp;·&nbsp; [Psi-k 2025 海报表彰](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909) &nbsp;·&nbsp; [晶体结构说明](https://github.com/CharlesChenME/CharlesChenME/blob/main/STRUCTURE.zh-CN.md)
