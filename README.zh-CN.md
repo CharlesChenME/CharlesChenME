@@ -2,9 +2,7 @@
 
 我在杜塞尔多夫的[马普可持续材料研究所](https://www.mpie.de/person/127677/2281)读博，用 DFT+U 研究[铁氧化物](https://www.mpie.de/5040388/FeOx_DFT)中的点缺陷和小极化子。
 
-**[发表于 npj Computational Materials（2026）](https://doi.org/10.1038/s41524-026-02281-w "Universal alignment of defect thermodynamics in hematite")** ·&nbsp;第一作者、共同通讯作者
-
-赤铁矿（α-Fe₂O₃）中同一种缺陷的形成能，在不同研究中相差超过 2 eV。我们以铁空位和间隙铁原子的形成能曲线交点为参照，统一了能量基准，将研究间的偏差缩小了约 80%。
+赤铁矿（α-Fe₂O₃）中同一种缺陷的形成能，不同论文的结果相差超过 2 eV。我们以铁空位和铁间隙原子的形成能曲线交点为参照，统一了能量基准，将研究间的偏差缩小了约 80%。发表于 [*npj Comput. Mater.*](https://doi.org/10.1038/s41524-026-02281-w) **12**, 284 (2026)。
 
 ### 下一次 DFT 计算，先算什么？
 

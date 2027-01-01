@@ -2,9 +2,7 @@
 
 I’m a PhD researcher at [MPI-SusMat](https://www.mpie.de/person/127677/2281) in Düsseldorf. I study point defects and small polarons in [iron oxides](https://www.mpie.de/5040388/FeOx_DFT) using DFT+U.
 
-**[Published in npj Computational Materials (2026)](https://doi.org/10.1038/s41524-026-02281-w "Universal alignment of defect thermodynamics in hematite")** ·&nbsp;First and co-corresponding author
-
-Reported formation energies for the same defect in hematite (α-Fe₂O₃) differed by more than 2 eV. We used the iron Frenkel pair as a common reference and reduced the discrepancy between studies by about 80%.
+For the same defect in hematite (α-Fe₂O₃), published formation energies differed by over 2 eV. We used the iron Frenkel pair as a common reference and reduced the discrepancy between studies by about 80%. Published in [*npj Comput. Mater.*](https://doi.org/10.1038/s41524-026-02281-w) **12**, 284 (2026).
 
 ### Which DFT calculation should I run next?
 
