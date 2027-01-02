@@ -1,6 +1,6 @@
 <p><a href="https://github.com/byhaochen/byhaochen/blob/main/STRUCTURE.zh-CN.md"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/byhaochen/main/assets/studio-zh-night-small.webp?v=0b87d9d3b9"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/byhaochen/byhaochen/main/assets/studio-zh-day-small.webp?v=164b1419e4"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/byhaochen/main/assets/studio-zh-night.webp?v=c569c3b0fb"><img width="100%" src="https://raw.githubusercontent.com/byhaochen/byhaochen/main/assets/studio-zh-day.webp?v=0209888144" alt="陈浩 Hao Chen。计算材料物理，缺陷热力学与 AI for Materials。橙色标出赤铁矿中的铁 Frenkel 缺陷对，包括一个铁空位和一个间隙铁原子。"></picture></a></p>
 
-我在杜塞尔多夫的[马普可持续材料研究所](https://www.mpie.de/person/127677/2281)读博，用 DFT+U 研究[铁氧化物](https://www.mpie.de/5040388/FeOx_DFT)中的点缺陷和小极化子。
+我在杜塞尔多夫的[马普可持续材料研究所](https://www.mpie.de/en)读博，用 DFT+U 研究[铁氧化物](https://www.mpie.de/5040388/FeOx_DFT)中的点缺陷和小极化子。
 
 对于赤铁矿（α-Fe₂O₃）中的同一种缺陷，不同研究给出的形成能可能相差约 2 eV。我们提出了一套能量对齐框架，将这一差距缩小了约 80%。详见论文 [*npj Comput. Mater.*](https://doi.org/10.1038/s41524-026-02281-w) **12**, 284 (2026)。
 
