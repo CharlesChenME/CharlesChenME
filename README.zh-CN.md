@@ -6,6 +6,8 @@
 
 ### 材料物理 × AI
 
+**[DefectTrace](https://github.com/byhaochen/DefectTrace)** — 不同论文中的缺陷形成能能直接比较吗？我用 Qwen3-VL 读取论文里的形成能图，再用曲线斜率核对电荷态。在一张氧空位形成能图中，模型初读给出 **−2**，实测斜率为 **+1.9988**，支持 **+2**。 [对齐三篇赤铁矿论文 →](https://byhaochen.github.io/DefectTrace/?lang=zh)
+
 **[DefectRank](https://github.com/byhaochen/DefectRank)** — 哪些缺陷构型值得优先做 DFT？我做的工具能生成八类缺陷构型。在 191 个氧化物的 +2 氧空位回测中，我用考虑电荷态的神经网络分配 38 个补算名额。同样算 229 次，相比只看 MACE 能差，漏掉最低能位点超过 0.1 eV 的晶体从 **32 个降至 12 个**。 [在线演示 →](https://byhaochen.github.io/DefectRank/?lang=zh)
 
 **[GapLens](https://github.com/byhaochen/GapLens)** — 能否在不对所有候选材料进行昂贵计算的情况下，发现宽带隙材料？我使用 LoRA 微调了 Qwen2.5，结合化学式和低成本的带隙估算进行材料筛选。模型仅筛选出测试集中的 **40%**，便覆盖了 **86.7%** 的宽带隙候选材料。 [在线演示 →](https://byhaochen.github.io/GapLens/?lang=zh)
