@@ -6,8 +6,8 @@
 
 ### 材料物理 × AI
 
-**[VacancyRank](https://github.com/byhaochen/VacancyRank)** — 晶体中的哪个氧原子最容易被移除？我使用 PyTorch 训练了一个神经网络，在进行昂贵的 DFT 计算之前，优先筛选最有潜力的氧空位。在 670 组包含三至四个候选位点的测试中，模型推荐的前两个位点命中最低能位点的比例达到 **84.3%**，随机选择则为 **60%**。 [在线演示 →](https://byhaochen.github.io/VacancyRank/)
+**[DefectRank](https://github.com/byhaochen/DefectRank)** — 哪些缺陷构型值得优先做 DFT？我做的工具能生成八类缺陷构型。在 191 个氧化物的 +2 氧空位回测中，我用考虑电荷态的神经网络分配 38 个补算名额。同样算 229 次，相比只看 MACE 能差，漏掉最低能位点超过 0.1 eV 的晶体从 **32 个降至 12 个**。 [在线演示 →](https://byhaochen.github.io/DefectRank/?lang=zh)
 
-**[GapLens](https://github.com/byhaochen/GapLens)** — 能否在不对所有候选材料进行昂贵计算的情况下，发现宽带隙材料？我使用 LoRA 微调了 Qwen2.5，结合化学式和低成本的带隙估算进行材料筛选。模型仅筛选出测试集中的 **40%**，便覆盖了 **86.7%** 的宽带隙候选材料。 [在线演示 →](https://byhaochen.github.io/GapLens/)
+**[GapLens](https://github.com/byhaochen/GapLens)** — 能否在不对所有候选材料进行昂贵计算的情况下，发现宽带隙材料？我使用 LoRA 微调了 Qwen2.5，结合化学式和低成本的带隙估算进行材料筛选。模型仅筛选出测试集中的 **40%**，便覆盖了 **86.7%** 的宽带隙候选材料。 [在线演示 →](https://byhaochen.github.io/GapLens/?lang=zh)
 
 [English](https://github.com/byhaochen) &nbsp;·&nbsp; [Psi-k 2025 海报表彰](https://www.mpie.de/5108526/poster-commendation-for-hao-chen?c=5004909)

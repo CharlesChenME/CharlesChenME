@@ -6,7 +6,7 @@ Reported formation energies for the same defect in hematite (α-Fe₂O₃) can d
 
 ### Materials Physics × AI
 
-**[VacancyRank](https://github.com/byhaochen/VacancyRank)** — Which oxygen atom takes the least energy to remove from a crystal? I trained a neural network in PyTorch to identify promising vacancy sites before running expensive DFT calculations. Across 670 tests with three or four candidate sites, the model’s top two choices captured the lowest-energy site **84.3%** of the time, compared with **60%** for random selection. [Try the demo →](https://byhaochen.github.io/VacancyRank/)
+**[DefectRank](https://github.com/byhaochen/DefectRank)** — Which defects should go to DFT first? My tool generates eight kinds of defect structures. For +2 oxygen vacancies in 191 oxides, I used a charge-aware neural network to assign 38 extra calculations. At the same budget of 229 jobs, **12 crystals** missed the DFT minimum by more than 0.1 eV, down from **32** using MACE energy margins alone. [Try the demo →](https://byhaochen.github.io/DefectRank/)
 
 **[GapLens](https://github.com/byhaochen/GapLens)** — Can we discover wide-bandgap materials without running expensive calculations on every candidate? I fine-tuned Qwen2.5 using LoRA to screen crystals from their chemical formulas and low-cost band gap estimates. By shortlisting just **40%** of the test set, the model captured **86.7%** of all wide-bandgap candidates. [Try the demo →](https://byhaochen.github.io/GapLens/)
 
